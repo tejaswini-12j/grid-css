@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <style>
+        .parent{
+            height:100vh;
+           display: grid;
+           gap:20px;
+        
+        }
+        .parent>*{
+            background-color: aqua;
+            
+        }
+        .child1{
+            grid-column-start: 1;
+            grid-column-end: 4;
+                    }
+       .child2{
+            grid-row:2/4;
+       }
+       .child3{
+        grid-column-start: 2;
+        grid-column-end: 4;
+       }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child1">green</div>
+        <div class="child2">red</div>
+        <div class="child3">blue</div>
+        <div class="child4">yellow</div>
+        <div class="child5">black</div>
+
+    </div>
+
+    
+</body>
+</html>
